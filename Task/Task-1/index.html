@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore Beautiful Moments</p>
+    </header>
+
+    <!-- Category Filters -->
+    <div class="filters">
+        <button class="active" onclick="filterImages('all', this)">All</button>
+        <button onclick="filterImages('nature', this)">Nature</button>
+        <button onclick="filterImages('animals', this)">Animals</button>
+        <button onclick="filterImages('travel', this)">Travel</button>
+    </div>
+
+    <!-- Image Gallery -->
+    <div class="gallery">
+
+        <div class="gallery-item nature">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600" alt="Forest">
+        </div>
+
+        <div class="gallery-item animals">
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=600" alt="Deer">
+        </div>
+
+        <div class="gallery-item travel">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Beach">
+        </div>
+
+        <div class="gallery-item nature">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Mountain">
+        </div>
+
+        <div class="gallery-item animals">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Dog">
+        </div>
+
+        <div class="gallery-item travel">
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=600" alt="Italy">
+        </div>
+
+        <div class="gallery-item nature">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Nature">
+        </div>
+
+        <div class="gallery-item animals">
+            <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=600" alt="Panda">
+        </div>
+
+        <div class="gallery-item travel">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600" alt="Road trip">
+        </div>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="close" onclick="closeLightbox()">&times;</span>
+
+        <button class="prev" onclick="changeImage(-1)">&#10094;</button>
+
+        <img id="lightboxImage" src="" alt="Selected image">
+
+        <button class="next" onclick="changeImage(1)">&#10095;</button>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
